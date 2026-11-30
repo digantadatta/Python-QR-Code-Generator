@@ -76,6 +76,7 @@ generate_decorative_qr("https://example.com", "example.png", fill_color="red", b
 ├── GoogleSiteQR.png            # Sample output
 ├── Google_Link_Code.png        # Sample output
 ├── requirements.txt
+├── .github/workflows/ci.yml    # CI: compile, flake8, smoke test
 └── LICENSE
 ```
 
